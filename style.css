@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.app {
+  width: 90%;
+  max-width: 400px;
+}
+
+.title {
+  text-align: center;
+  font-weight: 600;
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.balance-box h4 {
+  font-weight: 400;
+}
+
+.balance-box h2 {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.inc-exp-container {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  padding: 15px 10px;
+}
+
+.money {
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.money.plus { color: #0f0; }
+.money.minus { color: #ff5252; }
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 4px solid;
+  transition: transform 0.2s ease;
+}
+
+.list li:hover {
+  transform: translateY(-2px);
+}
+
+.list li.plus { border-color: #0f0; }
+.list li.minus { border-color: #ff5252; }
+
+.delete-btn {
+  background: rgba(255, 0, 0, 0.8);
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #ff0000;
+  transform: scale(1.1);
+}
+
+.form-control {
+  margin-bottom: 15px;
+}
+
+input[type="text"], input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+input[type="text"]:focus, input[type="number"]:focus {
+  box-shadow: 0 0 5px #2575fc;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #00c6ff;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(45deg, #0072ff, #00c6ff);
+  transform: translateY(-2px);
+}
+
+footer {
+  margin-top: 10px;
+  font-size: 13px;
+  opacity: 0.8;
+  text-align: center;
+}
+
+/* 🌐 Responsive Design */
+@media (max-width: 768px) {
+  .title {
+    font-size: 24px;
+  }
+
+  .glass {
+    padding: 15px;
+  }
+
+  .balance-box h2 {
+    font-size: 1.6rem;
+  }
+
+  .inc-exp-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .money {
+    font-size: 1rem;
+  }
+
+  .list li {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .btn {
+    padding: 10px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .app {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .glass {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  input[type="text"], input[type="number"] {
+    font-size: 14px;
+  }
+
+  .money {
+    font-size: 0.9rem;
+  }
+
+  footer {
+    font-size: 12px;
+  }
+}
+
